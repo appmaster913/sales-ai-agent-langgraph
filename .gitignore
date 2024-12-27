@@ -12,6 +12,7 @@ downloads/
 *.log
 *.csv
 *.env
-.vscode
 *.db
 *.json
+config.bat
+node_modules
